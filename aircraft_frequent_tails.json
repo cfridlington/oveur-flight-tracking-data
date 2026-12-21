@@ -1,6 +1,23 @@
 [
   {
-    "hex" : "ad854a",
+    "flights" : {
+      "SKW5738 " : 3,
+      "SKW5502 " : 6,
+      "SKW5557 " : 6,
+      "SKW5338 " : 5,
+      "SKW5271 " : 6,
+      "SKW4695 " : 1,
+      "SKW4729 " : 8,
+      "SKW5592 " : 2,
+      "SKW5713 " : 1,
+      "SKW410Z " : 4,
+      "SKW5961 " : 6,
+      "SKW5464 " : 1,
+      "SKW5942 " : 8,
+      "SKW5737 " : 5,
+      "SKW308R " : 2,
+      "SKW4790 " : 1
+    },
     "lastSeen" : 1789766839.3999999,
     "timesSeen" : [
       1780447202.3999999,
@@ -276,38 +293,53 @@
       1789742328.1,
       1789766100.1
     ],
-    "flights" : {
-      "SKW5942 " : 8,
-      "SKW5961 " : 6,
-      "SKW5271 " : 6,
-      "SKW5737 " : 5,
-      "SKW4790 " : 1,
-      "SKW4695 " : 1,
-      "SKW5557 " : 6,
-      "SKW5738 " : 3,
-      "SKW5592 " : 2,
-      "SKW308R " : 2,
-      "SKW5464 " : 1,
-      "SKW4729 " : 8,
-      "SKW410Z " : 4,
-      "SKW5502 " : 6,
-      "SKW5338 " : 5,
-      "SKW5713 " : 1
-    },
     "properties" : {
-      "registered_owner_country_iso_name" : "US",
-      "type" : "CRJ 200LR",
-      "registered_owner" : "United Express",
-      "registered_owner_operator_flag_code" : "SKW",
-      "registered_owner_country_name" : "United States",
-      "registration" : "N970SW",
       "manufacturer" : "Bombardier",
+      "type" : "CRJ 200LR",
+      "registered_owner_country_name" : "United States",
+      "registered_owner_operator_flag_code" : "SKW",
+      "registered_owner" : "United Express",
+      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/536\/001536753.jpg",
+      "registration" : "N970SW",
       "icao_type" : "CRJ2",
-      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/536\/001536753.jpg"
-    }
+      "registered_owner_country_iso_name" : "US"
+    },
+    "hex" : "ad854a"
   },
   {
-    "hex" : "aaa0fc",
+    "flights" : {
+      "SKW5880 " : 1,
+      "SKW5713 " : 2,
+      "SKW5425 " : 1,
+      "SKW5627 " : 2,
+      "SKW5946 " : 4,
+      "SKW5706 " : 1,
+      "SKW399Y " : 1,
+      "SKW5883 " : 8,
+      "SKW4694 " : 1,
+      "SKW4708 " : 1,
+      "SKW5613 " : 1,
+      "SKW5212 " : 5,
+      "SKW5562 " : 5,
+      "SKW5406 " : 1,
+      "SKW5549 " : 7,
+      "SKW5626 " : 2,
+      "SKW5305 " : 1,
+      "SKW6023 " : 2,
+      "SKW5724 " : 1,
+      "SKW4661 " : 3,
+      "SKW4683 " : 3,
+      "SKW450H " : 1,
+      "SKW5534 " : 5,
+      "SKW4632 " : 1,
+      "SKW4628 " : 3,
+      "SKW6046 " : 2,
+      "SKW5684 " : 1,
+      "SKW5688 " : 8,
+      "SKW5490 " : 1,
+      "SKW5583 " : 2,
+      "SKW5236 " : 1
+    },
     "lastSeen" : 1786427959.6,
     "timesSeen" : [
       1780072182.1,
@@ -571,53 +603,23 @@
       1786410195.8999999,
       1786427223.4
     ],
-    "flights" : {
-      "SKW5406 " : 1,
-      "SKW5236 " : 1,
-      "SKW5562 " : 5,
-      "SKW5212 " : 5,
-      "SKW5490 " : 1,
-      "SKW6046 " : 2,
-      "SKW5880 " : 1,
-      "SKW5626 " : 2,
-      "SKW5684 " : 1,
-      "SKW5688 " : 8,
-      "SKW4694 " : 1,
-      "SKW5425 " : 1,
-      "SKW5549 " : 7,
-      "SKW5305 " : 1,
-      "SKW5946 " : 4,
-      "SKW5534 " : 5,
-      "SKW5706 " : 1,
-      "SKW4683 " : 3,
-      "SKW399Y " : 1,
-      "SKW4632 " : 1,
-      "SKW4661 " : 3,
-      "SKW5613 " : 1,
-      "SKW6023 " : 2,
-      "SKW5713 " : 2,
-      "SKW5883 " : 8,
-      "SKW5724 " : 1,
-      "SKW4628 " : 3,
-      "SKW5583 " : 2,
-      "SKW450H " : 1,
-      "SKW4708 " : 1,
-      "SKW5627 " : 2
-    },
     "properties" : {
-      "type" : "CRJ 700 702ER",
-      "registered_owner_country_iso_name" : "US",
-      "registered_owner" : "United Express",
-      "registered_owner_operator_flag_code" : "SKW",
-      "registered_owner_country_name" : "United States",
-      "registration" : "N784SK",
       "manufacturer" : "Bombardier",
+      "registered_owner_country_name" : "United States",
+      "type" : "CRJ 700 702ER",
+      "registered_owner_operator_flag_code" : "SKW",
+      "registered_owner" : "United Express",
+      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/676\/001676979.jpg",
+      "registration" : "N784SK",
       "icao_type" : "CRJ7",
-      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/676\/001676979.jpg"
-    }
+      "registered_owner_country_iso_name" : "US"
+    },
+    "hex" : "aaa0fc"
   },
   {
-    "hex" : "ad06ff",
+    "flights" : {
+      "N9389L  " : 99
+    },
     "lastSeen" : 1785019828.6999998,
     "timesSeen" : [
       1780030190.2,
@@ -877,12 +879,35 @@
       1785004587.3,
       1785016332.6
     ],
-    "flights" : {
-      "N9389L  " : 99
-    }
+    "hex" : "ad06ff"
   },
   {
-    "hex" : "ad4528",
+    "flights" : {
+      "SKW4736 " : 1,
+      "SKW5502 " : 3,
+      "SKW5738 " : 1,
+      "SKW5557 " : 3,
+      "SKW5796 " : 1,
+      "SKW5503 " : 1,
+      "SKW5627 " : 1,
+      "SKW5338 " : 1,
+      "SKW5271 " : 8,
+      "SKW5707 " : 2,
+      "SKW4729 " : 5,
+      "SKW5592 " : 3,
+      "SKW6018 " : 1,
+      "SKW410Z " : 1,
+      "SKW5200 " : 1,
+      "SKW5961 " : 6,
+      "SKW6019 " : 1,
+      "SKW4779 " : 5,
+      "SKW5256 " : 1,
+      "SKW5942 " : 7,
+      "SKW5305 " : 2,
+      "SKW4662 " : 2,
+      "SKW5737 " : 6,
+      "SKW4790 " : 1
+    },
     "lastSeen" : 1787538883.5,
     "timesSeen" : [
       1781288669.8,
@@ -1133,46 +1158,23 @@
       1787529983,
       1787538205.1000001
     ],
-    "flights" : {
-      "SKW5305 " : 2,
-      "SKW6018 " : 1,
-      "SKW5961 " : 6,
-      "SKW5707 " : 2,
-      "SKW5942 " : 7,
-      "SKW5271 " : 8,
-      "SKW5737 " : 6,
-      "SKW5200 " : 1,
-      "SKW5557 " : 3,
-      "SKW4662 " : 2,
-      "SKW5738 " : 1,
-      "SKW4790 " : 1,
-      "SKW5503 " : 1,
-      "SKW5592 " : 3,
-      "SKW5796 " : 1,
-      "SKW4779 " : 5,
-      "SKW6019 " : 1,
-      "SKW4729 " : 5,
-      "SKW4736 " : 1,
-      "SKW410Z " : 1,
-      "SKW5627 " : 1,
-      "SKW5256 " : 1,
-      "SKW5502 " : 3,
-      "SKW5338 " : 1
-    },
     "properties" : {
-      "registered_owner_country_iso_name" : "US",
       "type" : "CRJ 200LR",
-      "registered_owner" : "United Express",
-      "registered_owner_operator_flag_code" : "SKW",
       "registered_owner_country_name" : "United States",
-      "registration" : "N954SW",
       "manufacturer" : "Bombardier",
+      "registered_owner_operator_flag_code" : "SKW",
+      "registered_owner" : "United Express",
+      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/542\/001542127.jpg",
+      "registration" : "N954SW",
       "icao_type" : "CRJ2",
-      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/542\/001542127.jpg"
-    }
+      "registered_owner_country_iso_name" : "US"
+    },
+    "hex" : "ad4528"
   },
   {
-    "hex" : "a693c7",
+    "flights" : {
+      "N52275  " : 125
+    },
     "lastSeen" : 1785464338.7,
     "timesSeen" : [
       1780074855.9,
@@ -1416,12 +1418,40 @@
       1784858757.8,
       1785463156.3999999
     ],
-    "flights" : {
-      "N52275  " : 125
-    }
+    "hex" : "a693c7"
   },
   {
-    "hex" : "aa9220",
+    "flights" : {
+      "SKW5880 " : 1,
+      "SKW5624 " : 1,
+      "SKW5713 " : 3,
+      "SKW5704 " : 1,
+      "SKW5627 " : 3,
+      "SKW5946 " : 2,
+      "SKW5706 " : 2,
+      "SKW5605 " : 1,
+      "SKW5883 " : 6,
+      "SKW5425 " : 1,
+      "SKW5338 " : 1,
+      "SKW5613 " : 4,
+      "SKW5962 " : 1,
+      "SKW5440 " : 1,
+      "SKW5212 " : 4,
+      "SKW5562 " : 4,
+      "SKW5961 " : 1,
+      "SKW5349 " : 1,
+      "SKW5406 " : 3,
+      "SKW430A " : 4,
+      "SKW4661 " : 4,
+      "SKW4683 " : 2,
+      "SKW5351 " : 2,
+      "SKW5534 " : 1,
+      "SKW4632 " : 5,
+      "SKW4628 " : 4,
+      "SKW420W " : 1,
+      "SKW5688 " : 10,
+      "SKW5236 " : 1
+    },
     "lastSeen" : 1788378119.8,
     "timesSeen" : [
       1780251509.1000001,
@@ -1656,51 +1686,23 @@
       1788297648.3,
       1788377466.3
     ],
-    "flights" : {
-      "SKW5406 " : 3,
-      "SKW5236 " : 1,
-      "SKW5562 " : 4,
-      "SKW5961 " : 1,
-      "SKW430A " : 4,
-      "SKW5212 " : 4,
-      "SKW5880 " : 1,
-      "SKW5688 " : 10,
-      "SKW420W " : 1,
-      "SKW5351 " : 2,
-      "SKW5704 " : 1,
-      "SKW5624 " : 1,
-      "SKW5425 " : 1,
-      "SKW5946 " : 2,
-      "SKW5534 " : 1,
-      "SKW5338 " : 1,
-      "SKW5706 " : 2,
-      "SKW5440 " : 1,
-      "SKW4683 " : 2,
-      "SKW5349 " : 1,
-      "SKW5962 " : 1,
-      "SKW4632 " : 5,
-      "SKW4661 " : 4,
-      "SKW5613 " : 4,
-      "SKW5713 " : 3,
-      "SKW5883 " : 6,
-      "SKW4628 " : 4,
-      "SKW5627 " : 3,
-      "SKW5605 " : 1
-    },
     "properties" : {
       "type" : "CRJ 700 702ER",
-      "registered_owner_country_iso_name" : "US",
-      "registered_owner" : "United Express",
-      "registered_owner_operator_flag_code" : "SKW",
       "registered_owner_country_name" : "United States",
-      "registration" : "N780SK",
       "manufacturer" : "Bombardier",
+      "registered_owner_operator_flag_code" : "SKW",
+      "registered_owner" : "United Express",
+      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/598\/001598715.jpg",
+      "registration" : "N780SK",
       "icao_type" : "CRJ7",
-      "url_photo" : "https:\/\/airport-data.com\/images\/aircraft\/001\/598\/001598715.jpg"
-    }
+      "registered_owner_country_iso_name" : "US"
+    },
+    "hex" : "aa9220"
   },
   {
-    "hex" : "adbd8e",
+    "flights" : {
+      "N98485  " : 59
+    },
     "lastSeen" : 1797740357.3,
     "timesSeen" : [
       1780064045.8,
@@ -1934,12 +1936,12 @@
       1797724790.3,
       1797739433.5
     ],
-    "flights" : {
-      "N98485  " : 59
-    }
+    "hex" : "adbd8e"
   },
   {
-    "hex" : "a35be4",
+    "flights" : {
+      "N3151E  " : 69
+    },
     "lastSeen" : 1786316659.5,
     "timesSeen" : [
       1780081252.8000002,
@@ -2170,12 +2172,67 @@
       1785010353.8,
       1786315678.7
     ],
-    "flights" : {
-      "N3151E  " : 69
-    }
+    "hex" : "a35be4"
   },
   {
-    "hex" : "a4c849",
+    "flights" : {
+      "SKW3208 " : 1,
+      "SKW3252 " : 3,
+      "SKW3093 " : 1,
+      "SKW3050 " : 2,
+      "SKW3059 " : 1,
+      "SKW3233 " : 1,
+      "SKW3009 " : 1,
+      "SKW3067 " : 1,
+      "SKW3070 " : 1,
+      "SKW3114 " : 1,
+      "SKW3465 " : 2,
+      "SKW3092 " : 1,
+      "SKW3468 " : 1,
+      "SKW3356 " : 1,
+      "SKW3313 " : 1,
+      "SKW3482 " : 1,
+      "SKW3447 " : 1,
+      "SKW3467 " : 1,
+      "SKW3432 " : 2,
+      "SKW3311 " : 1,
+      "SKW3232 " : 1,
+      "SKW3076 " : 1,
+      "SKW3375 " : 1,
+      "SKW3323 " : 1,
+      "SKW3475 " : 1,
+      "SKW3205 " : 1,
+      "SKW3413 " : 2,
+      "SKW3100 " : 2,
+      "SKW3225 " : 1,
+      "SKW3464 " : 1,
+      "SKW3287 " : 2,
+      "SKW3499 " : 1,
+      "SKW3091 " : 1,
+      "SKW3494 " : 1,
+      "SKW3030 " : 3,
+      "SKW3302 " : 1,
+      "SKW3047 " : 1,
+      "SKW3049 " : 2,
+      "SKW3178 " : 1,
+      "SKW3271 " : 1,
+      "SKW3056 " : 1,
+      "SKW3217 " : 1,
+      "SKW3466 " : 1,
+      "SKW3305 " : 1,
+      "SKW9791 " : 1,
+      "SKW3042 " : 1,
+      "SKW3315 " : 1,
+      "SKW3057 " : 1,
+      "SKW3025 " : 1,
+      "SKW3231 " : 3,
+      "SKW3404 " : 1,
+      "SKW3244 " : 1,
+      "SKW3450 " : 1,
+      "SKW3360 " : 3,
+      "SKW3440 " : 1,
+      "SKW3213 " : 2
+    },
     "lastSeen" : 1797702974,
     "timesSeen" : [
       1780258508,
@@ -2397,77 +2454,22 @@
       1797696843.4,
       1797702307.3999999
     ],
-    "flights" : {
-      "SKW3467 " : 1,
-      "SKW3404 " : 1,
-      "SKW3233 " : 1,
-      "SKW3213 " : 2,
-      "SKW3468 " : 1,
-      "SKW3244 " : 1,
-      "SKW3225 " : 1,
-      "SKW3482 " : 1,
-      "SKW3413 " : 2,
-      "SKW3178 " : 1,
-      "SKW3067 " : 1,
-      "SKW3208 " : 1,
-      "SKW3311 " : 1,
-      "SKW9791 " : 1,
-      "SKW3315 " : 1,
-      "SKW3076 " : 1,
-      "SKW3447 " : 1,
-      "SKW3466 " : 1,
-      "SKW3494 " : 1,
-      "SKW3114 " : 1,
-      "SKW3499 " : 1,
-      "SKW3356 " : 1,
-      "SKW3057 " : 1,
-      "SKW3375 " : 1,
-      "SKW3009 " : 1,
-      "SKW3070 " : 1,
-      "SKW3030 " : 3,
-      "SKW3231 " : 3,
-      "SKW3091 " : 1,
-      "SKW3323 " : 1,
-      "SKW3313 " : 1,
-      "SKW3475 " : 1,
-      "SKW3302 " : 1,
-      "SKW3217 " : 1,
-      "SKW3464 " : 1,
-      "SKW3465 " : 2,
-      "SKW3093 " : 1,
-      "SKW3450 " : 1,
-      "SKW3050 " : 2,
-      "SKW3025 " : 1,
-      "SKW3305 " : 1,
-      "SKW3049 " : 2,
-      "SKW3440 " : 1,
-      "SKW3252 " : 3,
-      "SKW3205 " : 1,
-      "SKW3287 " : 2,
-      "SKW3271 " : 1,
-      "SKW3092 " : 1,
-      "SKW3232 " : 1,
-      "SKW3042 " : 1,
-      "SKW3432 " : 2,
-      "SKW3047 " : 1,
-      "SKW3059 " : 1,
-      "SKW3056 " : 1,
-      "SKW3100 " : 2,
-      "SKW3360 " : 3
-    },
     "properties" : {
-      "registered_owner_country_iso_name" : "US",
-      "type" : "EMB-175 LL",
-      "registered_owner" : "Alaska Airlines",
-      "registered_owner_operator_flag_code" : "SKW",
-      "registered_owner_country_name" : "United States",
-      "registration" : "N407SY",
       "manufacturer" : "Embraer",
-      "icao_type" : "E75L"
-    }
+      "type" : "EMB-175 LL",
+      "registered_owner_country_name" : "United States",
+      "registered_owner_operator_flag_code" : "SKW",
+      "registered_owner" : "Alaska Airlines",
+      "registration" : "N407SY",
+      "icao_type" : "E75L",
+      "registered_owner_country_iso_name" : "US"
+    },
+    "hex" : "a4c849"
   },
   {
-    "hex" : "ad66e9",
+    "flights" : {
+      "N9627H  " : 56
+    },
     "lastSeen" : 1797121747,
     "timesSeen" : [
       1780084323.8,
@@ -2685,8 +2687,6 @@
       1796229975.4,
       1797120256.8999999
     ],
-    "flights" : {
-      "N9627H  " : 56
-    }
+    "hex" : "ad66e9"
   }
 ]
